@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>while is better</title>
+</head>
+
+<body>
+
+<button onclick="aparecer()">clique aqui</button>
+<script>
+function aparecer() {
+  let senhaCorreta = 10;
+
+  for (let d = 1; d <= 3; d++) {
+    let numeros = prompt("Digite a senha para entrar");
+
+    if (numeros == senhaCorreta) {
+      alert("Boa, meu fi 😎");
+      window.location.href = "file:///home/kakaroto/%C3%81rea%20de%20trabalho/segundo_site/teste.html"; // vai para outra página
+      break;
+    } else {
+      alert("Senha errada ❌");
+    }
+  }
+}
+</script>
+</body>
+</html>
+
